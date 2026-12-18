@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubik’s Cube Mathematics</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+        <script defer=""
+        src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+        <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+        </script>
+        <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+        <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            max-width: 700px;
+        }
+        img {
+            max-width: 100%;
+        }
+        .date {
+            font-style: italic;
+        }
+        .katex-display {
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+    </style>
+</head>
+<body>
+    <a href="/blog/">Back</a><br>
+    <h1>Rubik’s Cube Mathematics</h1>
+        <div class="date">2026-11-21</div>
+    <h1 id="rubiks-cube-mathematics">Rubik’s Cube Mathematics</h1>
+<p>November 21, 2026</p>
+<p>Jayden Lin</p>
+<figure>
+<img src="jayden.png" alt="Me holding a Rubik’s Cube" />
+<figcaption aria-hidden="true">Me holding a Rubik’s Cube</figcaption>
+</figure>
+<p>placeholder</p>
+<p>T pohis is a placeholder post so you can see how things render.
+Replace it with your first real post.</p>
+<p>Inline math goes between single dollar signs, like <span
+class="math inline">e^{i\pi} + 1 = 0</span>. Display math goes between
+double dollar signs:</p>
+<p><span class="math display">\sum_{n=1}^{\infty} \frac{1}{n^2} =
+\frac{\pi^2}{6}</span>
+ksjdhksjdhfkjsdhfkhsdkjfhsdkfhsdfiffkfifkfijkjfifkf</p>
+<p>Aligned equations work too:</p>
+<p><span class="math display">\begin{aligned}
+(a+b)^2 &amp;= (a+b)(a+b) \\
+        &amp;= a^2 + 2ab + b^2
+\end{aligned}</span></p>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a388664168a4c9cad77d384f39c772b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
